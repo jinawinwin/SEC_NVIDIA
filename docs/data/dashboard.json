@@ -6,7 +6,7 @@
   "sic": "Semiconductors & Related Devices",
   "fiscal_year_end": "0131"
  },
- "generated_at": "2026-10-25 15:53 UTC",
+ "generated_at": "2026-11-05 05:59 UTC",
  "latest_filing": {
   "accessionNumber": "0001045810-26-000075",
   "filingDate": "2026-08-26",
@@ -6772,18 +6772,18 @@
    "listing": "NASDAQ: QCOM",
    "role": "Rival \u2014 edge/on-device AI SoCs, data-center inference",
    "sec_filer": true,
-   "fiscal_year_end": "2025-09-28",
+   "fiscal_year_end": "2026-09-27",
    "currency": "USD",
-   "revenue": 44284000000,
-   "operating_income": 12355000000,
-   "net_income": 5541000000,
-   "rnd": 9042000000,
-   "total_assets": 50143000000,
+   "revenue": 43120000000,
+   "operating_income": 8658000000,
+   "net_income": 13628000000,
+   "rnd": 10207000000,
+   "total_assets": 60829000000,
    "gross_profit": null,
    "gross_margin": null,
-   "operating_margin": 0.27899467076144885,
-   "net_margin": 0.1251241983560654,
-   "rnd_ratio": 0.20418209737151116
+   "operating_margin": 0.20078849721706865,
+   "net_margin": 0.3160482374768089,
+   "rnd_ratio": 0.23671150278293135
   },
   {
    "ticker": "MU",

@@ -31,7 +31,7 @@ SEC EDGAR의 XBRL 공시 데이터(10-K / 10-Q)를 크롤링해 NVIDIA의 **연�
 | 최근 반기 | H1 FY2027 (~2026-07-26) | 177,837 | 95.8% | 75.0% | 65.9% | 118,010 | $4.85 |
 | 최근 분기 | Q2 FY2027 (~2026-07-26) | 96,221 | 105.9% | 75.0% | 66.2% | 59,688 | $2.46 |
 
-_자동 업데이트: 2026-10-25 15:53 UTC_
+_자동 업데이트: 2026-11-05 05:59 UTC_
 <!-- KEYFIGURES:END -->
 
 ## Global Peer Firms
@@ -44,7 +44,7 @@ _자동 업데이트: 2026-10-25 15:53 UTC_
 | 3 | Intel | United States | NASDAQ: INTC | Rival — Gaudi AI accelerators, Arc GPUs, x86 CPUs, foundry | 2025-12-27 | 52,853 | -4.2% | -0.5% | 26.1% |
 | 4 | Broadcom | United States | NASDAQ: AVGO | Rival — custom AI ASICs (XPUs) & Ethernet AI networking | 2025-11-02 | 63,887 | 39.9% | 36.2% | 17.2% |
 | 5 | Marvell Technology | United States | NASDAQ: MRVL | Rival — custom AI silicon, optical/electrical interconnect | 2026-01-31 | 8,195 | 16.1% | 32.6% | 25.3% |
-| 6 | Qualcomm | United States | NASDAQ: QCOM | Rival — edge/on-device AI SoCs, data-center inference | 2025-09-28 | 44,284 | 27.9% | 12.5% | 20.4% |
+| 6 | Qualcomm | United States | NASDAQ: QCOM | Rival — edge/on-device AI SoCs, data-center inference | 2026-09-27 | 43,120 | 20.1% | 31.6% | 23.7% |
 | 7 | Micron Technology | United States | NASDAQ: MU | Supplier — HBM memory for AI GPUs | 2026-09-03 | 133,188 | 74.6% | 63.8% | 4.2% |
 | 8 | Taiwan Semiconductor (TSMC) | Taiwan | NYSE: TSM / TWSE: 2330 | Supplier — leading-edge foundry & CoWoS packaging | 2024-12-31 | 88,268 | 45.7% | 40.0% | 7.1% |
 | 9 | Arm Holdings | United Kingdom | NASDAQ: ARM | Ecosystem — CPU IP used in Grace / data-center CPUs | 2026-03-31 | 4,920 | 18.3% | 18.4% | 56.4% |
